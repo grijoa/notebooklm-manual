@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>시니어를 위한 NotebookLM 완전 활용 웹교안</title>
+  <meta name="description" content="Google NotebookLM 원본 메모를 충분히 반영한 시니어 대상 DESIGN.md 기반 웹 강의교안" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero__scrim"></div>
+    <nav class="topbar" aria-label="상단 메뉴">
+      <a class="brand" href="#top">NOVA Manual</a>
+      <div class="topbar__links">
+        <a href="#overview">개요</a><a href="#curriculum">교안</a><a href="#prompts">프롬프트</a><a href="#checklist">체크리스트</a>
+      </div>
+    </nav>
+    <div class="hero__content">
+      <p class="eyebrow">SENIOR AI PRACTICE · NOTEBOOKLM</p>
+      <h1>시니어를 위한<br />NotebookLM 완전 활용 웹교안</h1>
+      <p class="lead">시간에 쫓기지 않고 NotebookLM의 개념, 소스 추가, 리서치, 스튜디오 기능, 슬라이드·플래시카드·여행가이드·포스터·제안서 제작까지 충분히 다루는 실습형 강의교안입니다.</p>
+      <div class="hero__actions"><a class="button button--primary" href="#curriculum">교안 시작</a><a class="button button--secondary" href="#prompts">프롬프트 모음</a></div>
+    </div>
+  </header>
+
+  <section class="summary-band" id="overview">
+    <div class="summary-band__inner">
+      <div>
+        <p class="section-kicker">OVERVIEW</p>
+        <h2>원본 내용을 충분히 반영한 확장형 수업 구조</h2>
+        <p>원본 문서의 NotebookLM 개요, 무료/유료 한도, 스튜디오 기능, Gemini 연동, 리서치 기능, 소스 평가 프롬프트, 슬라이드 제작, 음성파일 기반 슬라이드, 캐릭터 스타일북, 이미지 기반 가이드, 플래시카드, 여행가이드, 포스터, 제안서 제작 흐름을 시니어 눈높이에 맞춰 재구성했습니다.</p>
+      </div>
+      <div class="metric-grid"><div><strong>14</strong><span>학습 파트</span></div><div><strong>16</strong><span>복사 프롬프트</span></div><div><strong>충분</strong><span>시간 제한 없음</span></div></div>
+    </div>
+  </section>
+
+  <main class="layout" id="curriculum">
+    <aside class="toc" aria-label="교재 목차"><div class="toc__panel">
+      <p class="toc__title">목차</p>
+      <a href="#goals">목표</a><a href="#part-01">01 개요</a><a href="#part-02">02 계정·한도</a><a href="#part-03">03 스튜디오</a><a href="#part-04">04 팁</a><a href="#part-05">05 Gemini</a><a href="#part-06">06 리서치</a><a href="#part-07">07 소스평가</a><a href="#part-08">08 역할 프롬프트</a><a href="#part-09">09 슬라이드</a><a href="#part-10">10 음성파일</a><a href="#part-11">11 캐릭터·가이드</a><a href="#part-12">12 플래시카드</a><a href="#part-13">13 여행·포스터</a><a href="#part-14">14 제안서</a><a href="#prompts">프롬프트</a>
+    </div></aside>
+    <article class="content">
+
+      <section class="chapter" id="goals">
+        <p class="part-label">GOALS</p><h2>강의 목표와 운영 방식</h2>
+        <p>이 강의는 시니어 학습자가 NotebookLM을 자신의 생활·학습·업무 자료를 정리하는 도구로 사용할 수 있게 만드는 데 목적이 있습니다. 한 번에 모든 기능을 외우게 하는 것이 아니라, 반복 가능한 패턴을 익히게 합니다.</p>
+        <ul class="check-list"><li>내 자료를 기반으로 답변하는 AI의 개념을 이해한다.</li><li>소스를 추가하고 출처를 확인한다.</li><li>자료를 요약, 비교, 평가, 재구성하는 질문을 할 수 있다.</li><li>마인드맵, 보고서, 오디오, 슬라이드, 퀴즈, 플래시카드를 상황별로 고른다.</li><li>여행, 동호회, 가족 기록, 매장 홍보, 제안서 등 실생활 주제로 확장한다.</li></ul>
+        <div class="note"><strong>운영 원칙</strong><p>시니어 수업에서는 “한 기능을 설명하고 바로 실습”하는 짧은 반복이 가장 효과적입니다. 각 파트는 강사의 시연 → 함께 따라 하기 → 본인 주제로 바꿔보기 순서로 진행하세요.</p></div>
+      </section>
+
+      <section class="chapter" id="part-01">
+        <p class="part-label">PART 01</p><h2>NotebookLM 개요</h2>
+        <h3>1-1. NotebookLM을 한 문장으로 설명하기</h3>
+        <p>NotebookLM은 사용자가 직접 업로드하거나 연결한 자료를 읽고, 그 자료를 바탕으로 요약·질문 답변·보고서·슬라이드·퀴즈를 만들어주는 Google의 AI 노트 도구입니다.</p>
+        <div class="architecture"><div>자료 넣기</div><span></span><div>NotebookLM 분석</div><span></span><div>출처 달린 답변</div><span></span><div>결과물 생성</div></div>
+        <h3>1-2. 왜 시니어에게 유용한가</h3>
+        <ul class="check-list"><li>긴 문서를 대신 읽고 핵심만 정리해줍니다.</li><li>출처가 표시되어 답변을 확인하기 쉽습니다.</li><li>자료를 발표, 학습, 여행, 기록, 안내문 형태로 바꿀 수 있습니다.</li><li>글을 읽기 어려운 경우 오디오 개요로 들을 수 있습니다.</li></ul>
+        <div class="prompt-card"><button data-copy>복사</button><span>쉬운 설명</span><p>NotebookLM이 무엇인지 초등학생도 이해할 수 있게 3문장으로 설명해줘. 단, 내가 넣은 자료를 바탕으로 답한다는 점과 출처 확인이 가능하다는 점을 꼭 포함해줘.</p></div>
+      </section>
+
+      <section class="chapter" id="part-02">
+        <p class="part-label">PART 02</p><h2>접속, 계정, 무료/유료 한도 이해</h2>
+        <h3>2-1. 기본 접속</h3><ol class="step-list"><li>크롬 브라우저를 엽니다.</li><li><code>https://notebooklm.google.com/</code>에 접속합니다.</li><li>Google 계정으로 로그인합니다.</li><li><strong>+ Create new notebook</strong>을 클릭합니다.</li><li>실습용 노트북 제목을 입력합니다.</li></ol>
+        <h3>2-2. Gemini와 NotebookLM 연동</h3><p>Gemini와 NotebookLM은 같은 Google 계정일 때 연동 흐름을 사용할 수 있습니다. 단, 기능 범위는 계정 상태와 요금제에 따라 달라질 수 있으므로 수업에서는 무료 사용자가 직접 접속해 활용하는 경로를 기본으로 안내합니다.</p>
+        <h3>2-3. 원본 메모 기준 한도 안내</h3>
+        <div class="table-wrap"><table><thead><tr><th>항목</th><th>무료 버전 기준 설명</th><th>수업 안내</th></tr></thead><tbody><tr><td>노트북 수</td><td>최대 100개 수준으로 안내</td><td>수업별 노트북을 따로 만들어도 충분</td></tr><tr><td>노트북당 소스</td><td>50개 수준</td><td>처음에는 3~5개만 사용</td></tr><tr><td>소스 크기</td><td>최대 50만 단어, 200MB 수준</td><td>PDF·음성파일은 크기 확인</td></tr><tr><td>채팅/생성 기능</td><td>일일 제한 존재</td><td>강의 중 반복 생성은 주제별로 나누기</td></tr><tr><td>유료</td><td>Plus/Pro/Ultra 등은 무료 대비 생성량 증가</td><td>수업 필수는 아님</td></tr></tbody></table></div>
+        <div class="note"><strong>주의</strong><p>서비스 한도와 요금제는 바뀔 수 있습니다. 강의 자료에는 “2026.6.16 기준 원본 메모”라고 표시하고, 실제 수업 전 공식 화면에서 다시 확인하세요.</p></div>
+      </section>
+
+      <section class="chapter" id="part-03">
+        <p class="part-label">PART 03</p><h2>스튜디오 기능 전체 지도</h2>
+        <p>스튜디오는 NotebookLM이 자료를 읽고 난 뒤 결과물로 바꿔주는 곳입니다. 시니어에게는 기능 이름보다 “언제 쓰는지”를 먼저 알려주는 것이 좋습니다.</p>
+        <div class="table-wrap"><table><thead><tr><th>기능</th><th>역할</th><th>생활 예시</th></tr></thead><tbody><tr><td>마인드맵</td><td>전체 구조를 한눈에 보기</td><td>건강 강좌 내용 큰 그림</td></tr><tr><td>인포그래픽</td><td>복잡한 정보를 그림처럼 정리</td><td>복지제도 안내 포스터</td></tr><tr><td>AI 오디오 오버뷰</td><td>자료를 대화식 음성으로 듣기</td><td>산책하며 강의 복습</td></tr><tr><td>슬라이드</td><td>발표 자료 초안 만들기</td><td>동호회 발표, 여행 설명</td></tr><tr><td>동영상 개요</td><td>영상형 요약 자료</td><td>수업 홍보 콘텐츠</td></tr><tr><td>보고서</td><td>긴 문서형 정리</td><td>회의자료, 조사보고서</td></tr><tr><td>퀴즈</td><td>이해도 점검</td><td>수업 후 복습</td></tr><tr><td>플래시카드</td><td>반복 암기</td><td>여행 영어, 스마트폰 용어</td></tr></tbody></table></div>
+        <h3>3-1. 슬라이드 워터마크와 후처리</h3><p>원본 메모에는 슬라이드 워터마크 제거 도구와 PDF 합치기·압축 도구가 언급되어 있습니다. 실제 강의에서는 저작권과 서비스 약관을 먼저 확인하고, 공개 배포용 자료는 직접 편집 가능한 형태로 다시 정리하는 것을 권장합니다.</p>
+      </section>
+
+      <section class="chapter" id="part-04">
+        <p class="part-label">PART 04</p><h2>공유, 분석, Drive 연동 팁</h2>
+        <h3>4-1. 공유와 공동작업</h3><p>우측 상단의 공유 기능은 가족, 동호회, 강사와 수강생이 같은 노트북을 함께 볼 때 유용합니다. 수업에서는 공유 권한을 신중히 설정해야 합니다.</p>
+        <h3>4-2. 분석 기능</h3><p>공동작업 시 다른 사람이 어떤 질문을 했는지, 어떤 활동을 했는지 분석하여 다음 강의자료 개선에 활용할 수 있습니다.</p>
+        <h3>4-3. Google Drive 소스</h3><p>Drive에 있는 Docs 파일을 소스로 추가하면 문서가 업데이트될 때 팀 자료 흐름을 유지하기 좋습니다. 강의교안, 회의록, 제안서처럼 계속 수정되는 자료에 적합합니다.</p>
+        <div class="note"><strong>개인정보 원칙</strong><p>공유 노트북에는 주민등록번호, 금융정보, 병원 진단서, 가족의 민감한 기록을 넣지 않습니다. 수업 실습은 공개 가능한 자료로만 진행합니다.</p></div>
+      </section>
+
+      <section class="chapter" id="part-05">
+        <p class="part-label">PART 05</p><h2>Gemini에서 NotebookLM으로 이동하기</h2>
+        <p>원본 메모는 Gemini에서 NotebookLM을 선택하고, 새 노트북을 만들고, YouTube 링크를 소스로 추가하는 흐름을 설명합니다. 이 파트는 Google 생태계 안에서 자료를 이동시키는 방법을 다룹니다.</p>
+        <ol class="step-list"><li><code>https://gemini.google.com</code>에 접속합니다.</li><li>좌측 <strong>Notebooks</strong>를 클릭합니다.</li><li>우측 <strong>+ New notebook</strong>을 클릭합니다.</li><li>주제를 입력하고 새 노트북을 만듭니다.</li><li><strong>Add sources</strong>를 누릅니다.</li><li><strong>Add websites</strong>를 선택합니다.</li><li>YouTube나 참고 사이트에서 링크 주소를 복사합니다.</li><li>NotebookLM에 붙여넣고 <strong>Insert</strong>를 클릭합니다.</li><li>Gemini에서 추가 작업을 하거나 우측 상단 NotebookLM으로 이동합니다.</li></ol>
+        <div class="note"><strong>시니어 강의 팁</strong><p>이 파트는 클릭 경로가 길기 때문에 강사가 먼저 큰 화면으로 한 번 시연하고, 수강생은 옆 사람과 짝을 지어 따라 하게 하세요.</p></div>
+      </section>
+
+      <section class="chapter" id="part-06">
+        <p class="part-label">PART 06</p><h2>NotebookLM 리서치 기능</h2>
+        <h3>6-1. Fast Research와 Deep Research</h3><p>리서치 기능은 특정 주제에 대한 소스를 찾아오고, 관련 내용을 가져와 분석하는 흐름입니다. 실습 편의상 처음에는 Fast Research를 사용하고, 중요한 보고서나 깊은 조사가 필요할 때 Deep Research를 설명합니다.</p>
+        <ol class="step-list"><li>NotebookLM에서 <strong>+ Create new notebook</strong>을 클릭합니다.</li><li>팝업을 닫고 <strong>+ Add sources</strong>를 클릭합니다.</li><li>Fast Research 또는 Deep Research를 선택합니다.</li><li>조사할 주제를 입력합니다. 예: <strong>스마트폰 보이스피싱 예방법</strong></li><li>검색된 소스를 <strong>View</strong>로 확인합니다.</li><li>필요한 소스만 <strong>+ Import</strong>로 가져옵니다.</li></ol>
+        <div class="prompt-card"><button data-copy>복사</button><span>누락 정보 분석</span><p>소스들을 검토하여 정보의 누락된 부분이 있는지 분석해줘. 특히 이 주제를 온전히 이해하기 위해 필수적이지만 현재 소스에서 누락된 핵심 정보나 맥락이 무엇인지 구체적으로 알려줘.</p></div>
+        <div class="prompt-card"><button data-copy>복사</button><span>균형성 점검</span><p>소스들이 주제의 모든 측면을 포괄하고 있는지 분석해줘. 설명이 불충분하거나 근거가 부족한 영역, 추가 조사해야 할 반대의견이나 데이터를 구체적으로 알려줘.</p></div>
+        <div class="prompt-card"><button data-copy>복사</button><span>반대 의견 찾기</span><p>소스들에서 다루지 않고 있는 반대 의견, 대안적 시각, 대중에게 잘 알려지지 않은 소수 의견이나 틈새 관점 중 이 소스들이 놓치고 있는 흥미로운 시각을 구체적으로 제안해줘.</p></div>
+      </section>
+
+      <section class="chapter" id="part-07">
+        <p class="part-label">PART 07</p><h2>소스 평가와 데이터 밀도 높이기</h2>
+        <p>원본 메모의 핵심은 소스를 무작정 많이 모으는 것이 아니라, 좋은 소스를 선별하고, 오래된 자료나 불명확한 자료를 제외하면서 데이터의 밀도를 높이는 것입니다.</p>
+        <h3>7-1. 소스 종합 평가표</h3><div class="prompt-card"><button data-copy>복사</button><span>소스 종합 평가표</span><p>각 소스를 아래 기준으로 평가해 표로 정리해. 표는 소스명 | 핵심 요약 | 발행일 | 저자명/소속 | 소스 구분 | 신뢰도 | 참고가치 점수로 구성해줘. 핵심요약은 30자 이내, 소스 구분은 1차 자료/2차 분석/의견·칼럼으로 구분하고, 신뢰도는 ★★★★★ 형식, 참고가치는 1~10점으로 평가해줘.</p></div>
+        <h3>7-2. 주제별 대표 소스</h3><div class="prompt-card"><button data-copy>복사</button><span>주제별 대표 소스</span><p>모든 소스를 면밀히 검토하여 가장 비중 있게 다뤄진 주제와 관점 5가지를 선정해. 각 주제별로 가장 풍부하게 다룬 대표 소스 1개를 선정하고, 순위 | 핵심 주제/주요 관점 | 대표 소스 | 선정 근거로 정리해줘.</p></div>
+        <h3>7-3. 많이 인용된 소스 찾기</h3><div class="prompt-card"><button data-copy>복사</button><span>인용 빈도 확인</span><p>가장 많이 언급된 소스를 찾아서 표로 정리해. 표는 순위 | 소스 제목 | 인용 횟수 | 인용 소스로 구성해줘.</p></div>
+        <div class="note"><strong>강사용 설명</strong><p>시니어에게는 “좋은 재료를 골라야 좋은 요리가 나온다”고 설명하면 이해가 쉽습니다. 소스 평가는 AI 결과물의 품질을 높이는 재료 선별 과정입니다.</p></div>
+      </section>
+
+      <section class="chapter" id="part-08">
+        <p class="part-label">PART 08</p><h2>역할 맞춤형 프롬프트 만들기</h2>
+        <p>NotebookLM은 업로드된 소스 문서를 바탕으로 답변합니다. 따라서 원하는 결과가 있다면 역할, 배경, 작업, 제약, 출력 형식을 분명히 알려야 합니다.</p>
+        <div class="architecture"><div>역할</div><span></span><div>배경/목적</div><span></span><div>핵심 지시</div><span></span><div>제약</div><span></span><div>출력 형식</div></div>
+        <div class="prompt-card"><button data-copy>복사</button><span>맞춤형 프롬프트 생성</span><p>당신은 구글 NotebookLM의 활용을 극대화하는 전문 프롬프트 엔지니어입니다. 강의교안 제작 목적에 맞게 NotebookLM에 바로 복사해서 붙여넣을 수 있는 맞춤형 프롬프트를 작성해 주세요. 역할, 배경 및 목적, 핵심 지시사항, 제약 조건, 출력 형식을 반드시 포함해 주세요.</p></div>
+        <h3>8-1. Custom 목표 설정</h3><ol class="step-list"><li>생성된 프롬프트를 복사합니다.</li><li>NotebookLM 중앙 화면 우측의 줄 모양 아이콘을 클릭합니다.</li><li><strong>Define your conversational goal, style, or role</strong>에서 Custom을 선택합니다.</li><li>복사한 프롬프트를 붙여넣고 저장합니다.</li></ol>
+      </section>
+
+      <section class="chapter" id="part-09">
+        <p class="part-label">PART 09</p><h2>NotebookLM 슬라이드 제작</h2>
+        <h3>9-1. 바로 만들기</h3><ol class="step-list"><li>우측 <strong>Slide Deck</strong>에서 글자가 아니라 <strong>&gt;</strong> 부분을 클릭합니다.</li><li>Detailed Deck 또는 Presenter Deck을 선택합니다.</li><li>한국어, Short 또는 Default를 선택합니다.</li><li>주제와 대상, 장수를 프롬프트로 입력합니다.</li><li>결과 우측 상단 <strong>Revise</strong>로 수정합니다.</li><li>점 세 개 메뉴에서 PDF 또는 PPTX로 다운로드합니다.</li></ol>
+        <div class="prompt-card"><button data-copy>복사</button><span>슬라이드 목차 생성</span><p>시니어 대상 강의안이 필요합니다. 슬라이드에 들어갈 내용을 10장 이상으로 정리해줘. 첫 장은 표지, 마지막 장은 마무리로 구성하고, 각 슬라이드는 핵심 메시지 1개와 설명 3개 이하로 작성해줘.</p></div>
+        <h3>9-2. Report를 활용해 더 좋은 슬라이드 만들기</h3><ol class="step-list"><li>우측 Reports를 클릭합니다.</li><li>원하는 포맷으로 보고서를 만듭니다.</li><li>결과를 Convert to source로 소스화합니다.</li><li>해당 소스만 체크한 뒤 Slide Deck을 생성합니다.</li></ol>
+        <h3>9-3. Chat 결과를 소스로 바꾸기</h3><ol class="step-list"><li>채팅창에 슬라이드 내용을 10장으로 정리해달라고 요청합니다.</li><li>결과를 Save to note로 저장합니다.</li><li>수정이 필요하면 Export to Docs로 내보내 직접 수정합니다.</li><li>수정본을 다시 소스로 추가합니다.</li><li>수정본 소스만 체크한 뒤 Slide Deck을 생성합니다.</li></ol>
+      </section>
+
+      <section class="chapter" id="part-10">
+        <p class="part-label">PART 10</p><h2>음성파일 기반 슬라이드 만들기</h2>
+        <p>뉴스, 강의 녹음, 회의 녹음 같은 음성파일을 소스로 올리면 텍스트를 확인하고 슬라이드 제작 가이드로 변환할 수 있습니다.</p>
+        <ol class="step-list"><li>MP3 등 음성파일을 업로드합니다. 200MB 한도를 확인합니다.</li><li>소스에 올라온 파일을 클릭해 텍스트 내용을 확인합니다.</li><li>슬라이드 제작 가이드 프롬프트를 입력합니다.</li><li>답변을 메모에 저장합니다.</li><li>메모를 소스로 변환하고 이름을 <strong>슬라이드 목차</strong>로 바꿉니다.</li><li>Slide Deck의 &gt;를 눌러 목차 기준으로 슬라이드를 만듭니다.</li></ol>
+        <div class="prompt-card"><button data-copy>복사</button><span>음성 기반 슬라이드 제작 가이드</span><p>아래 조건에 맞는 슬라이드 제작 가이드를 작성해주세요. 첫 번째 슬라이드는 표지, 마지막은 마무리로 구성하고, 나머지는 문제 → 원인 → 해결 → 결론 흐름으로 구성합니다. 슬라이드 1장당 항목은 최대 3개를 초과하지 않습니다.</p></div>
+      </section>
+
+      <section class="chapter" id="part-11">
+        <p class="part-label">PART 11</p><h2>캐릭터 스타일북과 이미지 기반 가이드</h2>
+        <h3>11-1. 2D 캐릭터 기반 3D 스타일북</h3><p>원본 메모에는 캐릭터 이미지를 업로드한 뒤 원본 외형을 유지하면서 3D 마스코트 스타일북을 만드는 프롬프트가 포함되어 있습니다. 이 기능은 브랜드 캐릭터, 교육용 마스코트, 홍보물 제작에 응용할 수 있습니다.</p>
+        <ul class="check-list"><li>원본 얼굴, 눈, 코, 입, 헤어, 의상, 체형, 색상 팔레트를 유지합니다.</li><li>원본에 없는 안경, 모자, 장갑 등을 추가하지 않도록 지시합니다.</li><li>화이트 배경, 부드러운 스튜디오 조명, 여러 포즈를 요청합니다.</li></ul>
+        <h3>11-2. 이미지 6~7장으로 사용 안내 가이드 만들기</h3><p>키오스크, ATM, 스마트폰 앱 사용법처럼 절차가 있는 작업은 사진 몇 장만으로도 안내 슬라이드 초안을 만들 수 있습니다.</p>
+        <div class="prompt-card"><button data-copy>복사</button><span>이미지 기반 사용자 안내</span><p>각 번호의 이미지를 사용해서 절차를 설명하는 사용자 안내 슬라이드를 만들어줘. 시니어가 따라할 수 있도록 한 장에 한 행동만 설명하고, 버튼 이름과 주의사항을 크게 써줘.</p></div>
+      </section>
+
+      <section class="chapter" id="part-12">
+        <p class="part-label">PART 12</p><h2>플래시카드 활용</h2>
+        <p>플래시카드는 반복 학습에 적합합니다. 여행 영어, 스마트폰 용어, 건강 용어, 금융 용어처럼 짧게 반복해야 하는 주제에 좋습니다.</p>
+        <ol class="step-list"><li>학습 주제를 입력합니다. 예: 미국 여행에 필요한 초보자 맞춤 영어 회화</li><li>Custom 목표에 실제 상황, 예문, 발음, 한국어 해석, 패턴 설명을 요구합니다.</li><li>응답 길이는 Longer를 권장합니다.</li><li>학습 로드맵을 먼저 만든 뒤 Flashcards의 &gt;를 클릭합니다.</li><li>Easy를 선택하고 플래시카드 주제를 입력해 생성합니다.</li><li>휴대폰 NotebookLM 앱에서 스튜디오 탭으로 복습합니다.</li></ol>
+        <div class="prompt-card"><button data-copy>복사</button><span>플래시카드 학습 구성</span><p>이번 노트는 실전 학습용입니다. 핵심 개념을 플래시카드로 만들 수 있도록 용어, 쉬운 설명, 예시, 복습 질문 순서로 정리해줘.</p></div>
+      </section>
+
+      <section class="chapter" id="part-13">
+        <p class="part-label">PART 13</p><h2>여행가이드와 포스터 제작</h2>
+        <h3>13-1. 여행가이드 슬라이드</h3><p>여행 관련 유튜브 링크나 블로그를 소스로 넣고, 많이 언급된 맛집·관광지·숙소를 표로 정리한 뒤, 최단 경로 여행 코스와 슬라이드 자료로 확장합니다.</p>
+        <div class="prompt-card"><button data-copy>복사</button><span>여행 정보 표 정리</span><p>첨부한 여행 자료에서 가장 많이 언급된 맛집, 관광지, 숙소를 정리해. 표는 스팟 이름 | 주소 | 예상비용 | 이동방법 | 핵심요약 | 소요시간으로 구성해줘. 확실하지 않은 정보는 확인 불가라고 표시해줘.</p></div>
+        <div class="prompt-card"><button data-copy>복사</button><span>여행 코스 만들기</span><p>위 스팟을 바탕으로 최단 경로로 이동할 수 있는 2박 3일 여행 코스를 짜줘. 하루별 이동 동선, 식사 장소, 휴식 시간, 주의사항을 포함해줘.</p></div>
+        <h3>13-2. 포스터와 전단지 제작</h3><p>제품 사진이나 음식 사진을 소스로 올리고, 카탈로그 문구 → 인포그래픽/포스터 → 슬라이드 자료 순서로 확장합니다. 원본 메모의 짬뽕 예시는 매장 신메뉴 홍보 흐름으로 활용할 수 있습니다.</p>
+        <div class="prompt-card"><button data-copy>복사</button><span>포스터 문구 만들기</span><p>첨부한 제품 또는 매장 자료를 바탕으로 포스터에 사용할 문구와 내용을 작성해줘. 고객이 얻는 이점, 핵심 카피, 보조 설명, 행동 유도 문구로 구분해줘.</p></div>
+      </section>
+
+      <section class="chapter" id="part-14">
+        <p class="part-label">PART 14</p><h2>NotebookLM으로 제안서 만들기</h2>
+        <p>고객사 브랜드 링크, 제안사 제품 링크, 제품 이미지, 장점 또는 후기를 소스로 넣고 B2B 제안서 초안을 만들 수 있습니다. 단순 기능 소개가 아니라 고객사의 운영 고민을 해결하는 파트너 관점으로 구성해야 합니다.</p>
+        <ol class="step-list"><li>고객사 브랜드 링크를 준비합니다.</li><li>제안사 제품 링크와 제품 이미지를 준비합니다.</li><li>제품 장점, 후기, 사례를 소스로 추가합니다.</li><li>영업전문가 역할 프롬프트로 슬라이드 기획을 요청합니다.</li><li>결과를 메모에 저장하고 소스로 추가합니다.</li><li>Presenter Slides 또는 Gemini Canvas로 편집 가능한 슬라이드를 생성합니다.</li></ol>
+        <div class="prompt-card"><button data-copy>복사</button><span>B2B 제안서 슬라이드 기획</span><p>너는 10년차 B2B 영업전문가야. 고객사를 대상으로 판매할 제품을 제안하는 프레젠테이션 슬라이드 10장 이상을 기획해. 각 슬라이드별로 슬라이드 제목, 핵심 카피, 세부 내용, 추천 시각 자료를 정리해줘.</p></div>
+      </section>
+
+      <section class="chapter" id="prompts"><p class="part-label">PROMPT CARDS</p><h2>복사 가능한 전체 프롬프트 모음</h2><div class="prompt-card"><button data-copy>복사</button><span>처음 이해하기</span><p>NotebookLM이 무엇인지 초등학생도 이해할 수 있게 3문장으로 설명해줘. 단, 내가 넣은 자료를 바탕으로 답한다는 점과 출처 확인이 가능하다는 점을 꼭 포함해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>핵심 요약</span><p>이 자료의 핵심 내용을 5개로 요약해줘. 각 항목마다 내가 왜 알아야 하는지 한 문장으로 설명하고, 관련 출처도 함께 표시해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>누락 정보 확인</span><p>소스들을 검토하여 정보의 누락된 부분이 있는지 분석해줘. 특히 이 주제를 온전히 이해하기 위해 필수적이지만 현재 소스에서 누락된 핵심 정보나 맥락이 무엇인지 구체적으로 알려줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>균형성 점검</span><p>소스들이 주제의 모든 측면을 포괄하고 있는지 분석해줘. 설명이 불충분하거나 근거가 부족한 영역, 추가 조사해야 할 반대의견이나 데이터를 구체적으로 알려줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>반대 의견 찾기</span><p>소스들에서 다루지 않고 있는 반대 의견, 대안적 시각, 대중에게 잘 알려지지 않은 소수 의견이나 틈새 관점 중 이 소스들이 놓치고 있는 흥미로운 시각을 구체적으로 제안해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>소스 평가표</span><p>각 소스를 아래 기준으로 평가해 표로 정리해. 표는 소스명 | 핵심 요약 | 발행일 | 저자명/소속 | 소스 구분 | 신뢰도 | 참고가치 점수로 구성해줘. 핵심요약은 30자 이내, 소스 구분은 1차 자료/2차 분석/의견·칼럼으로 구분하고, 신뢰도는 ★★★★★ 형식, 참고가치는 1~10점으로 평가해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>대표 소스 선정</span><p>모든 소스를 면밀히 검토하여 가장 비중 있게 다뤄진 주제와 관점 5가지를 선정해. 각 주제별로 가장 풍부하게 다룬 대표 소스 1개를 선정하고, 순위 | 핵심 주제/주요 관점 | 대표 소스 | 선정 근거로 정리해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>많이 인용된 소스</span><p>가장 많이 언급된 소스를 찾아서 표로 정리해. 표는 순위 | 소스 제목 | 인용 횟수 | 인용 소스로 구성해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>강의안 프롬프트 생성</span><p>당신은 구글 NotebookLM의 활용을 극대화하는 전문 프롬프트 엔지니어입니다. 강의교안 제작 목적에 맞게 NotebookLM에 바로 복사해서 붙여넣을 수 있는 맞춤형 프롬프트를 작성해 주세요. 역할, 배경 및 목적, 핵심 지시사항, 제약 조건, 출력 형식을 반드시 포함해 주세요.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>슬라이드 목차</span><p>시니어 대상 강의안이 필요합니다. 슬라이드에 들어갈 내용을 10장 이상으로 정리해줘. 첫 장은 표지, 마지막 장은 마무리로 구성하고, 각 슬라이드는 핵심 메시지 1개와 설명 3개 이하로 작성해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>슬라이드 제작 가이드</span><p>아래 조건에 맞는 슬라이드 제작 가이드를 작성해주세요. 첫 번째 슬라이드는 표지, 마지막은 마무리로 구성하고, 나머지는 문제 → 원인 → 해결 → 결론 흐름으로 구성합니다. 슬라이드 1장당 항목은 최대 3개를 초과하지 않습니다.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>사용자 안내 슬라이드</span><p>각 번호의 이미지를 사용해서 절차를 설명하는 사용자 안내 슬라이드를 만들어줘. 시니어가 따라할 수 있도록 한 장에 한 행동만 설명하고, 버튼 이름과 주의사항을 크게 써줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>플래시카드 학습</span><p>이번 노트는 실전 학습용입니다. 핵심 개념을 플래시카드로 만들 수 있도록 용어, 쉬운 설명, 예시, 복습 질문 순서로 정리해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>여행 계획</span><p>첨부한 여행 자료에서 가장 많이 언급된 맛집, 관광지, 숙소를 정리해. 표는 스팟 이름 | 주소 | 예상비용 | 이동방법 | 핵심요약 | 소요시간으로 구성해줘. 확실하지 않은 정보는 확인 불가라고 표시해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>포스터 문구</span><p>첨부한 제품 또는 매장 자료를 바탕으로 포스터에 사용할 문구와 내용을 작성해줘. 고객이 얻는 이점, 핵심 카피, 보조 설명, 행동 유도 문구로 구분해줘.</p></div>
+<div class="prompt-card"><button data-copy>복사</button><span>제안서 슬라이드</span><p>너는 10년차 B2B 영업전문가야. 고객사를 대상으로 판매할 제품을 제안하는 프레젠테이션 슬라이드 10장 이상을 기획해. 각 슬라이드별로 슬라이드 제목, 핵심 카피, 세부 내용, 추천 시각 자료를 정리해줘.</p></div></section>
+
+      <section class="chapter" id="checklist"><p class="part-label">CLOSING</p><h2>수업 마무리 체크리스트</h2>
+        <ul class="check-list"><li>새 노트북을 만들 수 있다.</li><li>웹사이트, 유튜브, Drive, 복사 텍스트를 소스로 넣을 수 있다.</li><li>답변의 출처를 눌러 확인할 수 있다.</li><li>소스의 누락 정보, 반대 의견, 신뢰도를 질문할 수 있다.</li><li>슬라이드, 보고서, 퀴즈, 플래시카드 중 목적에 맞는 결과물을 만들 수 있다.</li><li>개인정보와 저작권을 조심해야 한다는 점을 이해한다.</li></ul>
+        <h3>추천 운영 순서</h3><div class="timeline"><div><time>1단계</time><p>개념 이해와 안전 원칙</p></div><div><time>2단계</time><p>새 노트북 만들기와 소스 추가</p></div><div><time>3단계</time><p>요약, 출처 확인, 교차검증</p></div><div><time>4단계</time><p>리서치와 소스 평가</p></div><div><time>5단계</time><p>슬라이드·플래시카드·포스터·제안서 제작</p></div><div><time>6단계</time><p>본인 주제로 개별 실습</p></div></div>
+      </section>
+    </article>
+  </main>
+  <footer class="footer"><span>시니어 NotebookLM 완전 활용 웹교안 · DESIGN.md 기반</span><a href="#top">맨 위로</a></footer>
+  <script src="./script.js"></script>
+</body>
+</html>
